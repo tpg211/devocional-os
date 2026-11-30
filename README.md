@@ -41,7 +41,7 @@ Um app devocional pessoal com 5 módulos integrados, construído em React puro e
 ## Setup local
 
 ```bash
-git clone https://github.com/tpg211/devocional-os.git
+git clone https://github.com/thaynarapeixoto/devocional-os.git
 cd devocional-os
 npm install
 npm run dev
